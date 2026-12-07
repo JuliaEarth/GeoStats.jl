@@ -169,6 +169,9 @@ This project would not be possible without the contributions of:
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/areynolds-IR"><img src="https://avatars.githubusercontent.com/u/212608544?v=4&size=70" width="70px" height="70px" alt="Andy Reynolds"/><br /><sub><b>Andy Reynolds</b></sub></a><br /><a href="https://github.com/JuliaEarth/GeoStats.jl/commits?author=areynolds-IR" title="Code">💻</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/vera-rubin"><img src="https://avatars.githubusercontent.com/u/322284620?v=4&size=70" width="70px" height="70px" alt="Nathan Chandrasekar"/><br /><sub><b>Nathan Chandrasekar</b></sub></a><br /><a href="https://github.com/JuliaEarth/GeoStats.jl/commits?author=vera-rubin" title="Code">💻</a></td>
     </tr>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/NginxL"><img src="https://avatars.githubusercontent.com/u/8777777?v=4&size=70" width="70px" height="70px" alt="NginxL"/><br /><sub><b>NginxL</b></sub></a><br /><a href="https://github.com/JuliaEarth/GeoStats.jl/commits?author=NginxL" title="Documentation">📖</a></td>
+    </tr>
   </tbody>
 </table>
 
