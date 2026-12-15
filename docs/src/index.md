@@ -339,6 +339,7 @@ This project would not be possible without the contributions of:
     <tr>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/NginxL"><img src="https://avatars.githubusercontent.com/u/8777777?v=4&size=70" width="70px" height="70px" alt="NginxL"/><br /><sub><b>NginxL</b></sub></a><br /><a href="https://github.com/JuliaEarth/GeoStats.jl/commits?author=NginxL" title="Documentation">📖</a></td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/mcontim"><img src="https://avatars.githubusercontent.com/u/2975798?v=4&size=70" width="70px" height="70px" alt="Matteo Conti"/><br /><sub><b>Matteo Conti</b></sub></a><br /><a href="https://github.com/JuliaEarth/GeoStats.jl/commits?author=mcontim" title="Code">💻</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://akzarma.github.io"><img src="https://avatars.githubusercontent.com/u/25038017?v=4&size=70" width="70px" height="70px" alt="Akshay Kumar Sharma"/><br /><sub><b>Akshay Kumar Sharma</b></sub></a><br /><a href="https://github.com/JuliaEarth/GeoStats.jl/commits?author=akzarma" title="Code">💻</a></td>
     </tr>
   </tbody>
 </table>
